@@ -11,7 +11,7 @@ from config import Config
 from utils.logging_setup import setup_logging
 
 log = logging.getLogger("nrbot")
-EXTENSIONS = ("cogs.monitor", "cogs.admin")
+EXTENSIONS = ("cogs.log_forwarder", "cogs.monitor", "cogs.admin")
 
 
 async def on_app_command_error(interaction: discord.Interaction, error: app_commands.AppCommandError) -> None:
